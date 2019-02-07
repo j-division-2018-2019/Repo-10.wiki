@@ -72,15 +72,27 @@ To make this machine , we need three DC motors , three rubber wheels ,
 few cables , LEDs , candy sticks and battery. We need to insert the
 DC motor into the wheel then We need to align the sticks in such a 
 way that if we stick the wheels to the sticks so that the rope should 
-get struck in between the wheels , we need to take a pvc pipe and arrange 
+get struck in between the wheels , we need to take a PVC pipe and arrange 
 the equipments and stick them in pyramid shape , then giving connection to
 the DC motors and attaching LED lights to the machine . Now the rope is 
 made to pass through PVC pipe and in between the wheels so that the rope 
 gets locked . When we start machine the wheels and the machine starts
 moving on the rope
 
+## Rope walking robot (4)
+  
+### WORKING PRINCIPLE
 
-   
+Rope climbing robot using scarp material like PVC pipes, bicycle spokes, and a 360 degree rotation servo motor.
+Bending the spokes in desired shape enables it to grasp the rope firmly and move forward . Also two slots are to be 
+made on PVC strip, for making rotatory motion to linear motion for movement of legs. Also the video depicts the rope
+climbing mechanism , which enables the robot to easily climb ropes without difficulty. By modifying the servo motor and arranging gears in the specific manner we need to remove motor wire from the circuit to make the motion continuous
+We need to remove the knotch from the servo motor to provide free movements. Now assemble the motor components back to how they were. Take two plastic to make slots in it which helps in the upward movement of legs. Make two pair of such legs.
+After fixing the legs bot will ready. 
+
+
+
+
 
 
 
