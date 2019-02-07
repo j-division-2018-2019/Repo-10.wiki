@@ -1,1 +1,76 @@
-hi
+# INTRODUCTION
+A study of the sloth bear in motion reveals that the bear uses both pairs of its limbs
+(fore limbs and hind limbs) to climb a rope or a tree. It moves both its hind limbs in one step
+and then both its fore limbs in another. Each pair of limbs acts as a gripper. Only one pair of
+limbs is used at a time for gripping the tree (while in motion) while the other pair slides over
+the tree. The bear uses its back as a hinge, the back being straight in one instant and bent in
+the other. This movement when coordinated can be a very efficient and a reliable mechanism
+for climbing. No wonder then, the sloth is one of the best climbers in nature. 
+In recent years, several researchers and groups have reported work on such biomimetic
+devices. For example, “The Robo-tuna” is an ongoing project at MIT’s
+department of ocean engineering, where attempts are being made to copy the motion of a
+blue-fin tuna in order to develop a better propulsion system for autonomous underwater
+vehicles. Many reported attempts are being made at the Marine Science Center,
+Northeastern University, to copy the behavior of lobsters for the purpose of conducting
+autonomous investigation of both the bottom and water column of the littoral zone of an
+ocean. 
+
+![Sloth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTykaO2LwVqm8ZbyaUzyiETg1PTlDc6IdmJG9Hj61jJnv0LLbn9)
+
+
+The ROBO-Sloth is comparatively simpler as far as its behavior is concerned. It has only to
+move along a pre-defined path. An improvement in design would be to enable the robot to
+shift between ropes, whereby the problem would become that of motion in space rather than
+along predefined path (rope).
+
+
+# DIY PROJECTS
+
+## Rope walking robot using Yellow DC motor(1)
+
+### WORKING PRINCIPLE
+
+
+Using yellow dc motor , ice cream sticks , iron wires and a battery we can make this
+DIY project.Using ice cream sticks the machine is made to look like humanoid robot 
+with yellow motor as a central body.Ice sticks are attached to the yellow motor using 
+some wooden materials to support the moving legs which are connected to the yellow
+DC motor. ice cream sticks are used to move the robot on the rope and there is an 
+alternative movement of legs so that the machine can move.
+
+ 
+
+## Rope climbing robot (2)
+
+### WORKING PRINCIPLE
+
+
+To make it , we need a geared motor or a servo motor . Now comes the 
+modification par , we need to open it and take the circuit out . Cut the three wires 
+from the circuit and take the middle wire which is connected to the body out . On the 
+top side of the gear there , there is a knot . Cut it out .Then connect back all long 
+wire from the motor . Check if the motor is continuously rotating . Exactly opposite 
+of the motor shaft , make a hole . Take an iron wire and bend it to 90 degrees and bend 
+it back to its initial position . Now pass it through the motor shaft to the opposite 
+side hole . Then glue it properly to the motor shaft . Exactly to the other side , 
+bend the wire to make it look like a bicycle paddle . On the top side of the motor , 
+make a hole and glue a gel pen refill . Put another iron wire through the refill and 
+glue it firmly . Now we need some plastic . Cut the plastic in certain desirable dimensions . 
+Now connect that hole with the motor shaft and the slot on the static shaft . Put some
+ pipe so that the leg can't come out . Now take aluminium wire and bend it in the given 
+figure . Make two such wires . Now screw it tightly with the legs . Connect a battery and a 
+switch in series with the motor and stick it with a double gear set . Apply some hot glue
+ and let it dry( on the two aluminium wires which act like legs) in order to increase 
+the friction with the rope . Now the rope climbing robot is complete!
+
+
+## Rope walking robot (3)
+
+### WORKING PRINCIPLE
+
+
+   
+
+
+
+
