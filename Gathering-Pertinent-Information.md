@@ -68,6 +68,17 @@ the friction with the rope . Now the rope climbing robot is complete!
 
 ### WORKING PRINCIPLE
 
+To make this machine , we need three DC motors , three rubber wheels , 
+few cables , LEDs , candy sticks and battery. We need to insert the
+DC motor into the wheel then We need to align the sticks in such a 
+way that if we stick the wheels to the sticks so that the rope should 
+get struck in between the wheels , we need to take a pvc pipe and arrange 
+the equipments and stick them in pyramid shape , then giving connection to
+the DC motors and attaching LED lights to the machine . Now the rope is 
+made to pass through PVC pipe and in between the wheels so that the rope 
+gets locked . When we start machine the wheels and the machine starts
+moving on the rope
+
 
    
 
