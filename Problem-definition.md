@@ -2,19 +2,19 @@
 
 Need statement : Rope walking machine.
 
-Designers : Zakee , Nischay , Laxmi, joystana.
+Designers : Zakee , Nischay , Laxmi, jyostana.
 
 Clients : Mr.Raghuraj
 
 | QUESTION SUCH AS | THIS QUESTION HELPS THE DESIGNER TO IDENTIFY |
 | ---------------- | -------------------------------------------- |
 | How much distance can it walk on the rope in one go? | Objective |
+| Should machine move the object efficiently | Objective | 
 | Do you need any power backup? | Objective|
 | Do you want the machine to Measure the distance to be traveled? | Objective |
 | Do you want the machine to Measure the altitude? | Objective |
 | The machine should be user friendly | Objective |
 | Do you want the machine to display the estimated time to travel the given distance? | Objective |
-| Should machine stop when the object falls off the carrier?  | Objective |
 | What should be minimum weight of the machine? | Constraints |
 | What would be the minimum cost of the machine? | Constraints |
 | What should be the maximum size of the machine? | Constraints |
@@ -32,17 +32,21 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SO
 | Based on the handling of the machine | The machine must be optimally arranged initially then shifted |
 | The rope slag  on increased temperature | The ropes must be temperature resistant |
 
-## A list of design objectives 
+## A list of design objectives
+ 
+1.The machine should travel atleast 5mts in one go.
 
-1.
+2.The machine should move the object efficiently and safely
 
-2.
+3.No need of power backup
 
-3.
+4.The machine should measure the distance  
 
-4.
+5.The machine may or may not measure the altitude
 
-5.
+6.The machine should be user friendly
+
+7.The machine should measure the estimated time to reach destination
 
 ## Prioritize the identified design objectives
 
