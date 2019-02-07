@@ -12,6 +12,7 @@ Clients : Mr.Raghuraj
 | Do you need any power backup? | Objective|
 | Do you want the machine to Measure the distance to be traveled? | Objective |
 | Do you want the machine to Measure the altitude? | Objective |
+| The machine should be user friendly | Objective |
 | Do you want the machine to display the estimated time to travel the given distance? | Objective |
 | Should machine stop when the object falls off the carrier?  | Objective |
 | What should be minimum weight of the machine? | Constraints |
@@ -20,8 +21,7 @@ Clients : Mr.Raghuraj
 | What should be the bluetooth range ( if using bluetooth ) of the machine? | Constraints |
 | How much weight can it lift? | Constraints |
 | What should be type of the machine (humanoid or machine)? | Constraints |
-| How the machine should be controlled? | Functions |
-| The machine should be user friendly | Functions | 
+| How the machine should be controlled? | Functions | 
 | How should the machine notify when it reaches destination? | Functions |
 | Should the machine notify when there is an intrusion? | Functions |
 
