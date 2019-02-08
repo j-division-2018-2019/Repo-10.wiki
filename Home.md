@@ -9,12 +9,12 @@
 ### Rope Walking Robot
 
 
-To be done by Team 15 J Division 2018-19(Even Sem)
+To be done by Team 10 J Division 2018-19(Even Sem)
 
 Under the Guidance of
 
 
-Ms. Madhu Asundi
+Mr. Raghuraj sir
 
 
 Team Members
