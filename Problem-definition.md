@@ -14,7 +14,7 @@ Clients : Mr.Raghuraj
 | How should be the motion of the machine | Objective | It should move with the help of Legs | 
 | Do you want the machine to move quickly | Objective | The machine should move as speed as possible |
 | What is the purpose of the machine? | Objective | The machine should be able carry the payload from one place to another place | 
-| What should be maximum weight of the machine? | Constraints |The maximum weight of the machine should be i kilo-grams| 
+| What should be maximum weight of the machine? | Constraints |The maximum weight of the machine should be 1 kilo-grams| 
 | What would be the maximum cost of the machine? | Constraints | At most 4000 rupees |
 | What should be the maximum size of the machine? | Constraints | The  size should be 18cm x 18cm x 18cm |
 | How much weight can it lift? | Constraints |  The machine should lift at least 20 grams |
