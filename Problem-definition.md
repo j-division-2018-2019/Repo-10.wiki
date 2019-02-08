@@ -23,7 +23,7 @@ Clients : Mr.Raghuraj
 | How the machine should be controlled? | Functions | 
 | How should the machine notify when it reaches destination? | Functions |
 | Should the machine notify when there is an intrusion? | Functions |
-| | How much distance can it walk on the rope in one go? | Functions |
+| How much distance can it walk on the rope in one go? | Functions |
 
 THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SOURCE , BASIC RESEARCH AND INTERACTION WITH THE CUSTOMERS . THIS SURVEY HELPED OUR TEAM IN UNDERSTANDING THE NEED OF CUSTOMER AND TO DESIGN THE PRODUCT IN IT .
 
