@@ -12,7 +12,6 @@ Clients : Mr.Raghuraj
 | Should machine move the object efficiently | Objective | 
 | Do you need any power backup? | Objective|
 | Do you want the machine to Measure the distance to be traveled? | Objective |
-| Do you want the machine to Measure the altitude? | Objective |
 | The machine should be user friendly | Objective |
 | Do you want the machine to display the estimated time to travel the given distance? | Objective |
 | Do you want the machine to move quickly | Objective |
@@ -43,13 +42,11 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SO
 
 4.The machine should measure the distance it has to travel .
 
-5.The machine may or may not measure the altitude.
+5.The machine should be user friendly.
 
-6.The machine should be user friendly.
+6.The machine should measure the estimated time to reach destination.
 
-7.The machine should measure the estimated time to reach destination.
-
-8.The machine should move quickly.
+7.The machine should move quickly.
 
 ## Prioritize the identified design objectives
 
@@ -85,7 +82,7 @@ The machine should be user friendly , efficient enough to carry the load safely
 
 ## Identify constraints
 
-1.The machine dimensions should be around 18mm x 18mm x 18mm .
+1.The machine dimensions should be around 18cm x 18cm x 18cm .
 
 2.The machine should weigh around 500 - 700 grams.
 
@@ -97,7 +94,7 @@ The machine should be user friendly , efficient enough to carry the load safely
 
 Design a machine that shifts objects from one place to another place .
 The machine should be user friendly , efficient enough to carry the load safely
- and move as quick as possible. The dimensions of the machine should be around 18mm x 18mm x 18mm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams and cost at the most Rupees 4000.
+ and move as quick as possible. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams and cost at the most Rupees 4000.
 
 
 ## Identify Functions 
@@ -112,4 +109,4 @@ The machine should be user friendly , efficient enough to carry the load safely
 
 Design a machine that shifts objects from one place to another place .
 The machine should be user friendly , efficient enough to carry the load safely
- and move as quick as possible. The dimensions of the machine should be around 18mm x 18mm x 18mm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams and cost at the most Rupees 4000. The communication with the machine should be chosen , it should sound buzzer and light LED when the destination is reached and should only sound the buzzer when there is an intrusion occurred .
+ and move as quick as possible. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams and cost at the most Rupees 4000. The communication with the machine should be chosen , it should sound buzzer and light LED when the destination is reached and should only sound the buzzer when there is an intrusion occurred .
