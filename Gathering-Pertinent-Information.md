@@ -25,7 +25,7 @@ along predefined path (rope).
 
 [Link to the site](http://www.nacomm03.ammindia.org/Articles/Rob009.pdf)
 
-## Existing Solution(s) -
+# Existing Solution(s) -
 
 ### Cable car -
 
