@@ -8,7 +8,6 @@ Clients : Mr.Raghuraj
 
 | QUESTION SUCH AS | THIS QUESTION HELPS THE DESIGNER TO IDENTIFY |
 | ---------------- | -------------------------------------------- |
-| How much distance can it walk on the rope in one go? | Objective |
 | Should machine move the object efficiently | Objective | 
 | Do you need any power backup? | Objective|
 | Do you want the machine to Measure the distance to be traveled? | Objective |
@@ -24,6 +23,7 @@ Clients : Mr.Raghuraj
 | How the machine should be controlled? | Functions | 
 | How should the machine notify when it reaches destination? | Functions |
 | Should the machine notify when there is an intrusion? | Functions |
+| | How much distance can it walk on the rope in one go? | Functions |
 
 THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SOURCE , BASIC RESEARCH AND INTERACTION WITH THE CUSTOMERS . THIS SURVEY HELPED OUR TEAM IN UNDERSTANDING THE NEED OF CUSTOMER AND TO DESIGN THE PRODUCT IN IT .
 
