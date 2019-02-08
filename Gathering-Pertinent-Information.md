@@ -91,20 +91,43 @@ We need to remove the knotch from the servo motor to provide free movements. Now
 After fixing the legs bot will ready. 
 
 
-COMPONENTS TO BE USED FOR MAKING ROPE WALKING ROBOT 
-1].DC motor 
-2].Servo motor 
-3].Relay
-4].IR sensor 
-5].LCD screen
-6].LED
-7].Micro controller(Arduino)
-8].Jumper wires
-9].Normal wires
-10].Arduino cables
-11].Acrylic sheet
+## COMPONENTS TO BE USED FOR MAKING ROPE WALKING ROBOT 
 
-EXPLANATION:
+
+1]DC motor 
+
+
+2]Servo motor 
+
+
+3]Relay
+
+
+4]IR sensor
+
+ 
+5]LCD screen
+
+
+6]LED
+
+
+7]Micro controller(Arduino)
+
+
+8]Jumper wires
+
+
+9]Normal wires
+
+
+10]Arduino cables
+
+
+11]Acrylic sheet
+
+
+## EXPLANATION:
 
 
 ### IR sensor:
