@@ -13,13 +13,13 @@ Clients : Mr.Raghuraj
 | Should the machine be user friendly | Objective | Yes the machine should user friendly |
 | How should be the motion of the machine | Objective | It should move with the help of Legs | 
 | Do you want the machine to move quickly | Objective | The machine should move as speed as possible |
-| What is the purpose of the machine? | Objective | The machine should be able carry the payload from one place to another place | 
+| What is the purpose of the machine? | Objective | The machine should be able carry the payload from one place to another place |
+| How the machine should be controlled? | Objectives | Remotely controlled | 
 | What should be maximum weight of the machine? | Constraints |The maximum weight of the machine should be 1 kilo-grams| 
 | What would be the maximum cost of the machine? | Constraints | At most 4000 rupees |
 | What should be the maximum size of the machine? | Constraints | The  size should be 18cm x 18cm x 18cm |
 | How much weight can it lift? | Constraints |  The machine should lift at least 20 grams |
 | How much distance can it walk on the rope in one go? | Constraints | The machine should walk 5 meters in one go |
-| How the machine should be controlled? | Functions | Remotely controlled |
 | Should the machine notify when it reaches destination? | Functions | Yes it should notify when it reaches the destination | 
 | Should the machine notify and stop the motion when there is an intrusion? | Functions | Yes it should notify and stop |
 | Do you want the machine to Measure the distance to be traveled? | Functions | Yes the machine should measure the distance |
@@ -47,7 +47,9 @@ THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SO
 
 6.The machine should carry some payload
 
-## Prioritize the identified design objectives
+7.The machine should be remotely controlled
+
+## Prioritize the identified design objectives.
 
 Priority among various objectives is set though
 
@@ -93,21 +95,17 @@ The machine should be user friendly , stable enough , carry the payload safely a
 ## Problem definition Version 1.2
 
 Design a machine that shifts objects from one place to another place .
-The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.
+The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible,the machine should be controlled remotely. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh at most 1 kilo-grams , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.
 
 ## Identify Functions 
 
-1.The machine should be remotely controlled.
+1.The machine should notify when it reaches it's destination.
 
-2.The machine should notify when it reaches it's destination.
+2.The machine should notify and stop when there is an intrusion occurred.  
 
-3.The machine should notify and stop when there is an intrusion occurred.  
-
-4.The machine should display the distance it has to travel.
-
-5.The machine should display the estimated time to travel a given distance.
+3.The machine should pick and place the object automatically.
 
 ## Problem definition 1.3
 
 Design a machine that shifts objects from one place to another place .
-The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh around 500 - 700 grams , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.The machine should be remotely controlled , notify when it reached its destination , notify and stop when there is an intrusion occurred and display the distance to be traveled , display the estimated time to travel.
+The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh at the most 1 kilo-gram , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.The machine should notify when it reached its destination , notify and stop when there is an intrusion occurred and should pick and place the object automatically .
