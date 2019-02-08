@@ -141,12 +141,14 @@ After fixing the legs bot will ready.
 
 ### IR sensor:
 
-
+![IR Sensor](https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg)
 
 IR sensor or infrared sensors are light based sensor that are used in various applications.Different applications 
 where IR sensor is implemented are mobile phones ,robots,industrial assembly etc.
 
 ### Bread board:
+
+![Bread Board](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
 
 
 A bread board is a construction base for prototyping of electronics.originally it was literally a bread board,
@@ -155,12 +157,14 @@ from analog and digital circuits to complete CPU.
 
 ### Audino:
 
+![Arduino](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
 
 Audino is widely used open sourse microcontroller board based on micro chip .The board is equipped with set of digital and 
 analog input/output-use of audino for energing a great benefit in creating their own projects and model.
 
 ### DC Geared Motor:
 
+![DC Geared motor](https://www.makerlab-electronics.com/my_uploads/2017/05/dc-gear-motor-sgm37-3530-12v-2.jpg)
 
 A geared dc motor has a greater assembly attached to the motor is counted in terms  rotations of the shaft per 
 minute and it is termed as rpm.
@@ -170,21 +174,28 @@ minute and it is termed as rpm.
 
 ### Servo motor:
 
+![Servo motor ](https://media.rs-online.com/t_large/F2636011-01.jpg)
 
 A Servo motor is rotatory actuator or linear actuator that allows for precise control of angular or linear position
 velocity and angular position and acceleration.
 
 ### Relay Board:
 
+![Relay board](https://5.imimg.com/data5/BE/HW/MY-41573657/4-channel-5v-relay-board-500x500.jpg)
+
 Relay breakout board helps to swith ac devices.It has terminals that are accessible with screw terminals,
 the relay board can handle current upto 10A. 
 
 ### Acrylic sheet:
 
+![Acrylic sheet](https://images-na.ssl-images-amazon.com/images/I/41yoGZjFwOL._SX425_.jpg)
+
 Acrylic sheet,with its modable material,lightweight nature,and high impact resistance,combined with superior optical
 clarity,is used in a wide range of applications.
 
 ### LED:
+
+![LED](https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg)
 
 A light emmitting diode is a semiconductor light sourse that emits light when current flows through it.
 Electrons in the semiconductor recombine with electron holes,releasing energy in the form of photons.This effect is 
@@ -192,23 +203,53 @@ called electroluminescence.
 
 ### LCD screen:
 
+![LCD screen](https://cdn.shopify.com/s/files/1/1439/6088/products/electric-part-lcd-screen-thin-1_e3f86462-9beb-48c0-b258-d7e8a839641b_1024x1024.jpg?v=1541423740)
 
 A liquid crystal display (LCD) is a flat-panel display or other electronically modulated optical device that uses
 the light the light-modulating properties of liquid crystals. 
 
-### Jumper wire
+### Jumper wire:
 
+![Jumper wire](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
 
 A Jumper wire is an electrical wire,or group of them in a cable,with a connector or pin at each end,which is normally 
 used to interconnect the components of a breadboard or other prototype or test circuit.
 
-## REFERENCES
+### Normal wires:
 
-### IMAGE
+![Normal wire](https://cdn.sparkfun.com/assets/f/7/7/9/1/51155039ce395f6140000006.jpg)
+
+A normal wire is a single, usually cylindrical, flexible strand or rod of metal. Normal wires are used to bear mechanical loads or electricity and telecommunications signals.
+
+## REFERENCES -
+
+### IMAGE LINKS -
 
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTykaO2LwVqm8ZbyaUzyiETg1PTlDc6IdmJG9Hj61jJnv0LLbn9
 
-### VIDEO LINKS
+https://d3b8hk1o42ev08.cloudfront.net/wp-content/uploads/2018/07/ir-sensor.jpg
+
+https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg
+
+https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg
+
+https://www.makerlab-electronics.com/my_uploads/2017/05/dc-gear-motor-sgm37-3530-12v-2.jpg
+
+https://media.rs-online.com/t_large/F2636011-01.jpg
+
+https://5.imimg.com/data5/BE/HW/MY-41573657/4-channel-5v-relay-board-500x500.jpg
+
+https://images-na.ssl-images-amazon.com/images/I/41yoGZjFwOL._SX425_.jpg
+
+https://d114hh0cykhyb0.cloudfront.net/images/uploads/rgb-fast-color-changing-led01.jpg
+
+https://cdn.shopify.com/s/files/1/1439/6088/products/electric-part-lcd-screen-thin-1_e3f86462-9beb-48c0-b258-d7e8a839641b_1024x1024.jpg?v=1541423740
+
+https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg
+
+https://cdn.sparkfun.com/assets/f/7/7/9/1/51155039ce395f6140000006.jpg
+
+### VIDEO LINKS -
 
 https://www.youtube.com/watch?v=G4Q8-k9LHBg  (1)
 
