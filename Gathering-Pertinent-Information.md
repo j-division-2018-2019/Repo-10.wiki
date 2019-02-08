@@ -95,6 +95,8 @@ climbing mechanism , which enables the robot to easily climb ropes without diffi
 We need to remove the knotch from the servo motor to provide free movements. Now assemble the motor components back to how they were. Take two plastic to make slots in it which helps in the upward movement of legs. Make two pair of such legs.
 After fixing the legs bot will ready.
 
+[Link to view the video](https://www.youtube.com/watch?v=t71fKz9pRvA)
+
 
 
 
@@ -138,6 +140,7 @@ After fixing the legs bot will ready.
 
 
 ### IR sensor:
+
 
 
 IR sensor or infrared sensors are light based sensor that are used in various applications.Different applications 
@@ -213,7 +216,7 @@ https://www.youtube.com/watch?v=LDC5t2SaqJ8&t=59s  (2)
 
 https://www.youtube.com/watch?v=kLzgBmsN5e8&t=1s  (3)
  
-
+https://www.youtube.com/watch?v=t71fKz9pRvA  (4)
 
 
 
