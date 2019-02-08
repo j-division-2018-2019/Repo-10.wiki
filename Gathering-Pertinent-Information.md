@@ -23,6 +23,17 @@ move along a pre-defined path. An improvement in design would be to enable the r
 shift between ropes, whereby the problem would become that of motion in space rather than
 along predefined path (rope).
 
+[Link to the site](http://www.nacomm03.ammindia.org/Articles/Rob009.pdf)
+
+## Existing Solution(s) -
+
+### Cable car -
+
+![Cable car](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFjv059ac0czOwbtvBw1mgNPI_3q-TIG5sUR0gjZtQUyq5Mw7CDg)
+
+An aerial lift (US), also known as a cable car (UK, Europe), is a means of cable transport in which cabins, cars, gondolas or open chairs are hauled above the ground by means of one or more cables. Aerial lift systems are frequently employed in mountainous territory where roads are relatively difficult to build and use, and have seen extensive use in mining. Aerial lift systems are relatively easy to move, and are and have been used to cross rivers and ravines.
+
+[Link to the site](https://en.wikipedia.org/wiki/Aerial_lift)
 
 # DIY PROJECTS
 
@@ -249,6 +260,8 @@ https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d
 
 https://cdn.sparkfun.com/assets/f/7/7/9/1/51155039ce395f6140000006.jpg
 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFjv059ac0czOwbtvBw1mgNPI_3q-TIG5sUR0gjZtQUyq5Mw7CDg
+
 ### VIDEO LINKS -
 
 https://www.youtube.com/watch?v=G4Q8-k9LHBg  (1)
@@ -259,7 +272,11 @@ https://www.youtube.com/watch?v=kLzgBmsN5e8&t=1s  (3)
  
 https://www.youtube.com/watch?v=t71fKz9pRvA  (4)
 
+### Site links -
 
+https://en.wikipedia.org/wiki/Aerial_lift
+
+http://www.nacomm03.ammindia.org/Articles/Rob009.pdf
 
 
 
