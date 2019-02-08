@@ -91,6 +91,85 @@ We need to remove the knotch from the servo motor to provide free movements. Now
 After fixing the legs bot will ready. 
 
 
+COMPONENTS TO BE USED FOR MAKING ROPE WALKING ROBOT 
+1].DC motor 
+2].Servo motor 
+3].Relay
+4].IR sensor 
+5].LCD screen
+6].LED
+7].Micro controller(Arduino)
+8].Jumper wires
+9].Normal wires
+10].Arduino cables
+11].Acrylic sheet
+
+EXPLANATION:
+
+
+### IR sensor:
+
+
+IR sensor or infrared sensors are light based sensor that are used in various applications.Different applications 
+where IR sensor is implemented are mobile phones ,robots,industrial assembly etc.
+
+### Bread board:
+
+
+A bread board is a construction base for prototyping of electronics.originally it was literally a bread board,
+a polished piece of wood user for slicing bread.A variety of electronic systems may be prototyped by using bread boards
+from analog and digital circuits to complete CPU.
+
+### Audino:
+
+
+Audino is widely used open sourse microcontroller board based on micro chip .The board is equipped with set of digital and 
+analog input/output-use of audino for energing a great benefit in creating their own projects and model.
+
+### DC Geared Motor:
+
+
+A geared dc motor has a greater assembly attached to the motor is counted in terms  rotations of the shaft per 
+minute and it is termed as rpm.
+
+
+### Advantage: The gear assembly helps in increasing the torque and reducing speed.
+
+### Servo motor:
+
+
+A Servo motor is rotatory actuator or linear actuator that allows for precise control of angular or linear position
+velocity and angular position and acceleration.
+
+### Relay Board:
+
+Relay breakout board helps to swith ac devices.It has terminals that are accessible with screw terminals,
+the relay board can handle current upto 10A. 
+
+### Acrylic sheet:
+
+Acrylic sheet,with its modable material,lightweight nature,and high impact resistance,combined with superior optical
+clarity,is used in a wide range of applications.
+
+### LED:
+
+A light emmitting diode is a semiconductor light sourse that emits light when current flows through it.
+Electrons in the semiconductor recombine with electron holes,releasing energy in the form of photons.This effect is 
+called electroluminescence.
+
+### LCD screen:
+
+
+A liquid crystal display (LCD) is a flat-panel display or other electronically modulated optical device that uses
+the light the light-modulating properties of liquid crystals. 
+
+### Jumper wire
+
+
+A Jumper wire is an electrical wire,or group of them in a cable,with a connector or pin at each end,which is normally 
+used to interconnect the components of a breadboard or other prototype or test circuit.
+ 
+
 
 
 
