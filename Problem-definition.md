@@ -2,7 +2,7 @@
 
 Need statement : Rope walking machine.
 
-Designers : Zakee , Nischay , Laxmi, jyostana.
+Designers : Zakee , Nischay , Laxmi, jyostna.
 
 Clients : Mr.Raghuraj
 
