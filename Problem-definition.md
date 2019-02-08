@@ -22,9 +22,8 @@ Clients : Mr.Raghuraj
 | How much distance can it walk on the rope in one go? | Constraints | The machine should walk 5 meters in one go |
 | Should the machine notify when it reaches destination? | Functions | Yes it should notify when it reaches the destination | 
 | Should the machine notify and stop the motion when there is an intrusion? | Functions | Yes it should notify and stop |
-| Do you want the machine to Measure the distance to be traveled? | Functions | Yes the machine should measure the distance |
-| Do you want the machine to display the estimated time to travel the given distance? | Functions | Yes it can display the time required to reach the destination |
-
+| What is the medium of the movement of the machine? | Function | Over rope | 
+| Should the machine notify when the battery is about to drain? | Function | The machine should notify when the battery is about to be drained |
 
 THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SOURCE , BASIC RESEARCH AND INTERACTION WITH THE CUSTOMERS . THIS SURVEY HELPED OUR TEAM IN UNDERSTANDING THE NEED OF CUSTOMER AND TO DESIGN THE PRODUCT IN IT .
 
@@ -105,7 +104,11 @@ The machine should be user friendly , stable enough , carry the payload safely a
 
 3.The machine should pick and place the object automatically.
 
+4.The machine should move over the rope.
+
+5.The machine should notify when the battery is about to drain.
+
 ## Problem definition 1.3
 
 Design a machine that shifts objects from one place to another place .
-The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible, the machine should be controlled remotely. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh at the most 1 kilo-gram , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.The machine should notify when it reached its destination , notify and stop when there is an intrusion occurred and should pick and place the object automatically .
+The machine should be user friendly , stable enough , carry the payload safely and move as quick as possible, the machine should be controlled remotely. The dimensions of the machine should be around 18cm x 18cm x 18cm , should weigh at the most 1 kilo-gram , carry a load of 15 - 20 grams , must cost at the most Rupees 4000 and should travel 5 meters in one go.The machine should notify when it reached its destination , notify and stop when there is an intrusion occurred ,should pick and place the object automatically , should move over a rope and notify when the battery is about to drain .
