@@ -146,6 +146,7 @@ After fixing the legs bot will ready.
 
 11]Acrylic sheet
 
+12]Bread Board
 
 ## EXPLANATION:
 
