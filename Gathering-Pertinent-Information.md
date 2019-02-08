@@ -38,7 +38,8 @@ some wooden materials to support the moving legs which are connected to the yell
 DC motor. ice cream sticks are used to move the robot on the rope and there is an 
 alternative movement of legs so that the machine can move.
 
- 
+[Link to view the video](https://www.youtube.com/watch?v=G4Q8-k9LHBg)
+
 
 ## Rope climbing robot (2)
 
@@ -63,6 +64,8 @@ switch in series with the motor and stick it with a double gear set . Apply some
  and let it dry( on the two aluminium wires which act like legs) in order to increase 
 the friction with the rope . Now the rope climbing robot is complete!
 
+[Link to view the video](https://www.youtube.com/watch?v=LDC5t2SaqJ8&t=59s)
+
 
 ## Rope walking robot (3)
 
@@ -79,6 +82,8 @@ made to pass through PVC pipe and in between the wheels so that the rope
 gets locked . When we start machine the wheels and the machine starts
 moving on the rope
 
+[Link to view the video](https://www.youtube.com/watch?v=kLzgBmsN5e8&t=1s)
+
 ## Rope walking robot (4)
   
 ### WORKING PRINCIPLE
@@ -88,7 +93,9 @@ Bending the spokes in desired shape enables it to grasp the rope firmly and move
 made on PVC strip, for making rotatory motion to linear motion for movement of legs. Also the video depicts the rope
 climbing mechanism , which enables the robot to easily climb ropes without difficulty. By modifying the servo motor and arranging gears in the specific manner we need to remove motor wire from the circuit to make the motion continuous
 We need to remove the knotch from the servo motor to provide free movements. Now assemble the motor components back to how they were. Take two plastic to make slots in it which helps in the upward movement of legs. Make two pair of such legs.
-After fixing the legs bot will ready. 
+After fixing the legs bot will ready.
+
+
 
 
 ## COMPONENTS TO BE USED FOR MAKING ROPE WALKING ROBOT 
@@ -191,6 +198,20 @@ the light the light-modulating properties of liquid crystals.
 
 A Jumper wire is an electrical wire,or group of them in a cable,with a connector or pin at each end,which is normally 
 used to interconnect the components of a breadboard or other prototype or test circuit.
+
+## REFERENCES
+
+### IMAGE
+
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTykaO2LwVqm8ZbyaUzyiETg1PTlDc6IdmJG9Hj61jJnv0LLbn9
+
+### VIDEO LINKS
+
+https://www.youtube.com/watch?v=G4Q8-k9LHBg  (1)
+
+https://www.youtube.com/watch?v=LDC5t2SaqJ8&t=59s  (2)
+
+https://www.youtube.com/watch?v=kLzgBmsN5e8&t=1s  (3)
  
 
 
