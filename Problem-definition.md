@@ -6,24 +6,26 @@ Designers : Zakee , Nischay , Laxmi, jyostna.
 
 Clients : Mr.Raghuraj
 
-| QUESTION SUCH AS | THIS QUESTION HELPS THE DESIGNER TO IDENTIFY |
-| ---------------- | -------------------------------------------- |
-| Should machine move the object efficiently | Objective | 
-| Do you need any power backup? | Objective|
-| Do you want the machine to Measure the distance to be traveled? | Objective |
-| The machine should be user friendly | Objective |
-| Do you want the machine to display the estimated time to travel the given distance? | Objective |
-| Do you want the machine to move quickly | Objective |
-| What should be minimum weight of the machine? | Constraints |
-| What would be the minimum cost of the machine? | Constraints |
-| What should be the maximum size of the machine? | Constraints |
-| What should be the Bluetooth range ( if using Bluetooth ) of the machine? | Constraints |
+| ### QUESTION SUCH AS | ### THIS QUESTION HELPS THE DESIGNER TO IDENTIFY | ### ANSWERS |
+| ---------------- | -------------------------------------------- |-|
+| Should machine move the object with stability | Objective | Yes the machine should carry the object with stability so that the object with ease |
+| Do you need any power backup? | Objective| no,not necessary |
+| Do you want the machine to Measure the distance to be traveled? | Objective | Yes the machine should measure the distance |
+| The machine should be user friendly | Objective | Yes the machine should user friendly |
+| Do you want the machine to display the estimated time to travel the given distance? | Objective | Yes it can display the time required to reach the destination |
+| Do you want the machine to move quickly | Objective | The should move as speed as possible |
+| What should be minimum weight of the machine? | Constraints |The minimum weight of the machine should be around 500-700| 
+| What would be the minimum cost of the machine? | Constraints | At most 4000 rupees |
+| What should be the maximum size of the machine? | Constraints | The  size should be 18*18*18
+| What should be the Bluetooth range ( if using Bluetooth ) of the machine? | Constraints | 
 | How much weight can it lift? | Constraints |
 | What should be type of the machine (humanoid or machine)? | Constraints |
+| How much distance can it walk on the rope in one go? | Constraints |
 | How the machine should be controlled? | Functions | 
 | How should the machine notify when it reaches destination? | Functions |
 | Should the machine notify when there is an intrusion? | Functions |
-| How much distance can it walk on the rope in one go? | Functions |
+| What is the purpose of the machine? | Functions |
+
 
 THE FOLLOWING ARE THE INFORMATION OBTAINED FROM THE WEBSITE SEARCH , LITERACY SOURCE , BASIC RESEARCH AND INTERACTION WITH THE CUSTOMERS . THIS SURVEY HELPED OUR TEAM IN UNDERSTANDING THE NEED OF CUSTOMER AND TO DESIGN THE PRODUCT IN IT .
 
