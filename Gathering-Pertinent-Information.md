@@ -161,7 +161,6 @@ where IR sensor is implemented are mobile phones ,robots,industrial assembly etc
 
 ![Bread Board](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
 
-
 A bread board is a construction base for prototyping of electronics.originally it was literally a bread board,
 a polished piece of wood user for slicing bread.A variety of electronic systems may be prototyped by using bread boards
 from analog and digital circuits to complete CPU.
@@ -179,7 +178,6 @@ analog input/output-use of audino for energing a great benefit in creating their
 
 A geared dc motor has a greater assembly attached to the motor is counted in terms  rotations of the shaft per 
 minute and it is termed as rpm.
-
 
 ### Advantage: The gear assembly helps in increasing the torque and reducing speed.
 
