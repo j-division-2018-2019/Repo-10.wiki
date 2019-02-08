@@ -2,21 +2,21 @@
 
 Need statement : Rope walking machine.
 
-Designers : Zakee , Nischay , Laxmi, jyostna.
+Designers : Zakee , Nischay , Laxmi, jyotsna.
 
 Clients : Mr.Raghuraj
 
 | QUESTION SUCH AS |  THIS QUESTION HELPS THE DESIGNER TO IDENTIFY | ANSWERS |
 | ---------------- | -------------------------------------------- |-|
-| Should machine move the object with stability | Objective | Yes the machine should carry the object with stability so that the object with ease |
+| Should machine move the object with stability | Objective | Yes the machine should carry the object with stability so that the object is not damaged |
 | Do you need any power backup? | Objective| not necessary |
 | Should the machine be user friendly | Objective | Yes the machine should user friendly |
 | How should be the motion of the machine | Objective | It should move with the help of Legs | 
 | Do you want the machine to move quickly | Objective | The machine should move as speed as possible |
 | What is the purpose of the machine? | Objective | The machine should be able carry the payload from one place to another place | 
-| What should be minimum weight of the machine? | Constraints |The minimum weight of the machine should be around 500-700| 
-| What would be the minimum cost of the machine? | Constraints | At most 4000 rupees |
-| What should be the maximum size of the machine? | Constraints | The  size should be 18 x 18 x 18 |
+| What should be maximum weight of the machine? | Constraints |The maximum weight of the machine should be i kilo-grams| 
+| What would be the maximum cost of the machine? | Constraints | At most 4000 rupees |
+| What should be the maximum size of the machine? | Constraints | The  size should be 18cm x 18cm x 18cm |
 | How much weight can it lift? | Constraints |  The machine should lift at least 20 grams |
 | How much distance can it walk on the rope in one go? | Constraints | The machine should walk 5 meters in one go |
 | How the machine should be controlled? | Functions | Remotely controlled |
