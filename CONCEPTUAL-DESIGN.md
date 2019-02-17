@@ -1,2 +1,12 @@
 # BLACK BOX
 ![](https://user-images.githubusercontent.com/47131502/52909035-331d5b80-32a7-11e9-93ac-b6f448e844a7.PNG)
+
+# MORPHOLOGICAL CAHRT
+
+| SL NO. | FUNCTIONS | MEAN-1 | MEAN-2 | MEAN-3 | MEAN-4 |
+|--------|-----------|--------|--------|--------|--------|
+| 01 | PICK AND PLACE | Bluetooth controlled app. | A simple pick and place robot consists of two rigid bodies on a moving base connected together with rotary joint. | Parallelogram and 4 bar mechanism. | Four wheeled geared mechanism. |
+| 02 | MOTION OF ROBOT | Leg mechanism. |       Ankle mechanism. | Rolling mechanism. | Hopping mechanism. |
+| 03 | Obstacle sensing | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
+| 04 | Notification | Casper suite |     Buzzer | BRMS Dashboard | Pepper system |
+ 
