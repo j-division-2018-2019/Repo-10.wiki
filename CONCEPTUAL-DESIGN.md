@@ -7,6 +7,6 @@
 |--------|-----------|--------|--------|--------|--------|
 | 01 | PICK AND PLACE | Bluetooth controlled app. | A simple pick and place robot consists of two rigid bodies on a moving base connected together with rotary joint. | Parallelogram and 4 bar mechanism. | Four wheeled geared mechanism. |
 | 02 | MOTION OF ROBOT | Leg mechanism. |       Ankle mechanism. | Rolling mechanism. | Hopping mechanism. |
-| 03 | Obstacle sensing | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
-| 04 | Notification | Casper suite |     Buzzer | BRMS Dashboard | Pepper system |
+| 03 | OBSTACLE SENSING | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
+| 04 | NOTIFICATION | Casper suite |     Buzzer | BRMS Dashboard | Pepper system |
  
