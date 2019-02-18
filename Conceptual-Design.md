@@ -11,6 +11,21 @@
 
 4. Notification
 
+## USER INTERACTION - SYSTEM BEHAVIOR
+
+
+| USER INTERACTION | SYSTEM RESPONSE |
+|-|-|
+| 1.Turn on the system | 2. System is activated |
+| 3.Place the load | 4.Detects the load |
+| 5.Input to pickup load | 6. Picks up the Load |
+| ------ | 7.Accepts the load |
+| ------ | 8. Stores Load |
+| ------ | 9. Starts moving |
+| ------ | 10. Detects Obstruction(if any) |
+| ------ | 11. Stops and Notifies |
+| 12.User input to deliver load | 13. Delivers Load |
+
 ## FUCTIONAL TREE
 
 ![](https://user-images.githubusercontent.com/47107481/52970177-edf94680-33d8-11e9-9f51-d6ccc76c3fb2.png)
