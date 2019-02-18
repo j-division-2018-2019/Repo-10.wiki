@@ -33,5 +33,18 @@
 
 # CONCEPT-1
 
+![design 1](https://user-images.githubusercontent.com/47107481/52970541-29484500-33da-11e9-9db4-9ac321332384.jpg)
+
 # CONCEPT-2
+
 ![RACK AND PINION MECHANISM](https://user-images.githubusercontent.com/47131502/52962981-a10b7500-33c4-11e9-837c-2036076cf5b7.jpg)
+
+# CONCEPT-3
+
+![design 3](https://user-images.githubusercontent.com/47107481/52970550-2f3e2600-33da-11e9-9a81-a5ee21921150.jpg)
+
+# CONCEPT-4
+
+![design 4](https://user-images.githubusercontent.com/47107481/52970553-32d1ad00-33da-11e9-8958-5de28633acf5.jpg)
+
+
