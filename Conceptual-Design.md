@@ -12,4 +12,4 @@
 
 # MECHANISM
 ## CONCEPT-1
-
+![](https://user-images.githubusercontent.com/47131502/52959747-0b201c00-33bd-11e9-9110-17efa87c5a98.jpg)
