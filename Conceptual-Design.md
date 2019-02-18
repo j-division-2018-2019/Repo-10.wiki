@@ -10,3 +10,6 @@
 | 03 | OBSTACLE SENSING | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
 | 04 | NOTIFICATION | Casper suite |     Buzzer | BRMS Dashboard | Pepper system |
 
+# MECHANISM
+## CONCEPT-1
+
