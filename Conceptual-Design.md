@@ -1,8 +1,17 @@
 ## BLACK BOX
 ![](https://user-images.githubusercontent.com/47131502/52909035-331d5b80-32a7-11e9-93ac-b6f448e844a7.PNG)
 
-## FUCTIONAL TREE
+## LIST OF MAIN FUNCTIONS
 
+1. Pick and place the object
+
+2. Notify when there is an intrusion and stop
+
+3. Intrusion 
+
+4. Notification
+
+## FUCTIONAL TREE
 
 ![](https://user-images.githubusercontent.com/47107481/52970177-edf94680-33d8-11e9-9f51-d6ccc76c3fb2.png)
 
@@ -20,6 +29,9 @@
 | 03 | OBSTACLE SENSING | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
 | 04 | NOTIFICATION | Casper suite |     Buzzer | BRMS Dashboard | Pepper system |
 
-# MECHANISM
-## CONCEPT-1
+## MECHANISM
+
+# CONCEPT-1
+
+# CONCEPT-2
 ![RACK AND PINION MECHANISM](https://user-images.githubusercontent.com/47131502/52962981-a10b7500-33c4-11e9-837c-2036076cf5b7.jpg)
