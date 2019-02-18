@@ -3,7 +3,9 @@
 
 ## FUCTIONAL TREE
 
-![expo function tree](https://user-images.githubusercontent.com/47107481/52970052-7fb48400-33d8-11e9-8215-d8d58e6a6820.png)
+
+![](https://user-images.githubusercontent.com/47107481/52970177-edf94680-33d8-11e9-9f51-d6ccc76c3fb2.png)
+
 
 ## GLASS BOX
 
