@@ -1,6 +1,10 @@
 ## BLACK BOX
 ![](https://user-images.githubusercontent.com/47131502/52909035-331d5b80-32a7-11e9-93ac-b6f448e844a7.PNG)
 
+## FUCTIONAL TREE
+
+![expo function tree](https://user-images.githubusercontent.com/47107481/52970052-7fb48400-33d8-11e9-8215-d8d58e6a6820.png)
+
 ## GLASS BOX
 
 ![](https://user-images.githubusercontent.com/47107481/52968408-1c742300-33d3-11e9-881e-a20e8b38c208.png)
