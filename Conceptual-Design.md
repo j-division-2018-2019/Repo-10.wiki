@@ -16,4 +16,4 @@
 
 # MECHANISM
 ## CONCEPT-1
-![](https://user-images.githubusercontent.com/47131502/52959747-0b201c00-33bd-11e9-9110-17efa87c5a98.jpg)
+![RACK AND PINION MECHANISM](https://user-images.githubusercontent.com/47131502/52962981-a10b7500-33c4-11e9-837c-2036076cf5b7.jpg)
