@@ -1,5 +1,9 @@
-# BLACK BOX
+## BLACK BOX
 ![](https://user-images.githubusercontent.com/47131502/52909035-331d5b80-32a7-11e9-93ac-b6f448e844a7.PNG)
+
+## GLASS BOX
+
+![](https://user-images.githubusercontent.com/47107481/52960727-6bb05880-33bf-11e9-8d75-532ce46e4e26.png)
 
 # MORPHOLOGICAL CAHRT
 
