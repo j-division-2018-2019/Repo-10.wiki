@@ -3,7 +3,7 @@
 
 ## GLASS BOX
 
-![](https://user-images.githubusercontent.com/47107481/52960727-6bb05880-33bf-11e9-8d75-532ce46e4e26.png)
+![](https://user-images.githubusercontent.com/47107481/52968408-1c742300-33d3-11e9-881e-a20e8b38c208.png)
 
 # MORPHOLOGICAL CAHRT
 
