@@ -38,7 +38,7 @@
 
 | SL NO. | FUNCTIONS | MEAN-1 | MEAN-2 | MEAN-3 | MEAN-4 |
 |--------|-----------|--------|--------|--------|--------|
-| 01 | PICK AND PLACE | Extendable arm | Electromagnet | hook and cage | Vaccum |
+| 01 | PICK AND PLACE | Extendable arm | Electromagnet | hook and cage | pulley |
 | 02 | MOTION OF ROBOT | Leg mechanism. |       Ankle mechanism. | Rolling mechanism. | Hopping mechanism. |
 | 03 | OBSTACLE SENSING | SONAR | Laser range finder | Ultrasonic sensor | Ir sensor |
 | 04 | NOTIFICATION | LED  |     Buzzer | Flag | App in device |
