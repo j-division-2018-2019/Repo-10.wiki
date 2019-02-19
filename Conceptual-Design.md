@@ -28,8 +28,7 @@
 
 ## FUCTIONAL TREE
 
-![](https://user-images.githubusercontent.com/47107481/52970177-edf94680-33d8-11e9-9f51-d6ccc76c3fb2.png)
-
+![](https://user-images.githubusercontent.com/47107481/52988096-f3c84980-3423-11e9-94fe-b2a961d1b758.png)
 
 ## GLASS BOX
 
@@ -48,7 +47,7 @@
 
 # CONCEPT-1
 
-![design 1](https://user-images.githubusercontent.com/47107481/52970541-29484500-33da-11e9-9db4-9ac321332384.jpg)
+![](https://user-images.githubusercontent.com/47107481/52988097-f3c84980-3423-11e9-9032-3a4d38fc0e9e.jpg)
 
 # CONCEPT-2
 
@@ -56,10 +55,12 @@
 
 # CONCEPT-3
 
-![design 3](https://user-images.githubusercontent.com/47107481/52970550-2f3e2600-33da-11e9-9a81-a5ee21921150.jpg)
+![](https://user-images.githubusercontent.com/47107481/52988098-f460e000-3423-11e9-8099-3cf8c07622f1.jpg)
 
 # CONCEPT-4
 
-![design 4](https://user-images.githubusercontent.com/47107481/52970553-32d1ad00-33da-11e9-8958-5de28633acf5.jpg)
+![](https://user-images.githubusercontent.com/47107481/52988099-f460e000-3423-11e9-92a6-4e68d36fe9ac.jpg)
 
+
+![expo function tree](https://user-images.githubusercontent.com/47107481/52988096-f3c84980-3423-11e9-94fe-b2a961d1b758.png)
 
