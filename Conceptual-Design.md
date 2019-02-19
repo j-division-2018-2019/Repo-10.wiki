@@ -62,5 +62,5 @@
 ![](https://user-images.githubusercontent.com/47107481/52988099-f460e000-3423-11e9-92a6-4e68d36fe9ac.jpg)
 
 
-![expo function tree](https://user-images.githubusercontent.com/47107481/52988096-f3c84980-3423-11e9-94fe-b2a961d1b758.png)
+
 
