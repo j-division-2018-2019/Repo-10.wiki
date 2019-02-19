@@ -40,7 +40,7 @@
 |--------|-----------|--------|--------|--------|--------|
 | 01 | PICK AND PLACE | Extendable arm | Electromagnet | hook and cage | Vaccum |
 | 02 | MOTION OF ROBOT | Leg mechanism. |       Ankle mechanism. | Rolling mechanism. | Hopping mechanism. |
-| 03 | OBSTACLE SENSING | Wire-suspended mobile robot |      Laser range finder | Ultrasonic sensor | Ir sensor |
+| 03 | OBSTACLE SENSING | SONAR | Laser range finder | Ultrasonic sensor | Ir sensor |
 | 04 | NOTIFICATION | LED  |     Buzzer | Flag | App in device |
 
 ## MECHANISM
