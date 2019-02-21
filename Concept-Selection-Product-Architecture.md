@@ -4,7 +4,7 @@
 | 1 | Pick and place |
 | 2 | motion of machine |
 | 3 | Obstacle detection |
-| 4 | Notification |one 
+| 4 | Notification |
 
 Interaction details :
 
@@ -19,7 +19,60 @@ Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances a
 | Sub System 1 | | | |
 |-|-|-|-|
 |  | Sub System 2 | Sub System 3 | Sub System 4 |
-| Energy Interaction | | | |
-| Data Interaction | | | |
-| Material Interaction | | | |
-| Spatial Interaction | | | |
+| Energy Interaction | 0 | 0 | 0 |
+| Data Interaction | 0 | 0 | 0 |
+| Material Interaction | 1 | 0 | 0 |
+| Spatial Interaction | 1 | 0 | 0 |
+
+Explanation
+
+1. The machine picks the payload and moves on the rope.
+
+2. For picking the machine there is necessary of motion of machine.
+
+| Sub System 2 | | | |
+|-|-|-|-|
+|  | Sub System 1 | Sub System 3 | Sub System 4 |
+| Energy Interaction | 0 |  |  |
+| Data Interaction | 0 |  |  |
+| Material Interaction | 1 |  |  |
+| Spatial Interaction | 1 |  |  |
+
+Explanation
+
+1. The machine picks the payload and moves on the rope.
+
+2. For picking the machine there is necessary of motion of machine.
+
+| Sub System 3 | | | |
+|-|-|-|-|
+|  | Sub System 1 | Sub System 2 | Sub System 4 |
+| Energy Interaction |  |  |  |
+| Data Interaction |  |  |  |
+| Material Interaction |  |  |  |
+| Spatial Interaction |  |  |  |
+
+Explanation
+
+1. The machine picks the payload and moves on the rope.
+
+2. For picking the machine there is necessary of motion of machine.
+
+| Sub System 4 | | | |
+|-|-|-|-|
+|  | Sub System 1 | Sub System 2 | Sub System 3 |
+| Energy Interaction |  |  |  |
+| Data Interaction |  |  |  |
+| Material Interaction |  |  |  |
+| Spatial Interaction |  |  |  |
+
+Explanation
+
+1. The machine picks the payload and moves on the rope.
+
+2. For picking the machine there is necessary of motion of machine.
+
+
+
+
+
