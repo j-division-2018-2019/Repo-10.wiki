@@ -80,44 +80,49 @@ Explanation
 | Sub System 2 | | | |
 |-|-|-|-|
 |  | Sub System 1 | Sub System 3 | Sub System 4 |
-| Energy Interaction | 0 |  |  |
-| Data Interaction | 0 |  |  |
-| Material Interaction | 1 |  |  |
-| Spatial Interaction | 1 |  |  |
+| Energy Interaction | 0 | 0 | 0 |
+| Data Interaction | 0 | 1 | 0 |
+| Material Interaction | 1 | 0 | 0 |
+| Spatial Interaction | 1 | 1 | 0 |
 
 Explanation
 
 1. The machine picks the payload and moves on the rope.
 
 2. For picking the machine there is necessary of motion of machine.
+
+3. When the obstacle is detected the message is sent to the machine to stop.
+
+4. The motion of the machine stops when there is an obstacle.
+
 
 | Sub System 3 | | | |
 |-|-|-|-|
 |  | Sub System 1 | Sub System 2 | Sub System 4 |
-| Energy Interaction |  |  |  |
-| Data Interaction |  |  |  |
-| Material Interaction |  |  |  |
-| Spatial Interaction |  |  |  |
+| Energy Interaction | 0 | 0 | 0 |
+| Data Interaction | 0 | 1 | 1 |
+| Material Interaction | 0 | 0 | 0 |
+| Spatial Interaction | 0 | 1 | 0 |
 
 Explanation
 
-1. The machine picks the payload and moves on the rope.
+1. When the obstacle is detected the message is sent to the machine to stop.
 
-2. For picking the machine there is necessary of motion of machine.
+2. The motion of the machine stops when there is an obstacle.
+
+3. An message is sent to the machine to notify the user when the obstacle is detected 
 
 | Sub System 4 | | | |
 |-|-|-|-|
 |  | Sub System 1 | Sub System 2 | Sub System 3 |
-| Energy Interaction |  |  |  |
-| Data Interaction |  |  |  |
-| Material Interaction |  |  |  |
-| Spatial Interaction |  |  |  |
+| Energy Interaction | 0 | 0 | 0 |
+| Data Interaction | 0 | 0 | 1 |
+| Material Interaction | 0 | 0 | 0 |
+| Spatial Interaction | 0 | 0 | 0 |
 
 Explanation
 
-1. The machine picks the payload and moves on the rope.
-
-2. For picking the machine there is necessary of motion of machine.
+1. An message is sent to the machine to notify the user when the obstacle is detected 
 
 
 
