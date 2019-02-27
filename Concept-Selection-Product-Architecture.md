@@ -64,7 +64,7 @@ Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances a
 
 | Sub System 1 | | | 
 |-|-| 
-|  | Sub System 2 | 
+|  | Sub System 2 | |
 | Energy Interaction | 0 | 
 | Data Interaction | 0 | 
 | Material Interaction | 1 | 
