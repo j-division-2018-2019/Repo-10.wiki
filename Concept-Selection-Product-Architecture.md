@@ -62,8 +62,8 @@ Data Interaction : Signals (tactile , acoustic , electrical , visual , etc ) tha
 
 Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances and constraints that must be maintained between the sub system.
 
-| Sub System 1 | | 
-|-|
+| Sub System 1 | | | 
+|-| 
 |  | Sub System 2 | 
 | Energy Interaction | 0 | 
 | Data Interaction | 0 | 
@@ -92,36 +92,7 @@ Explanation
 
 3. When the obstacle is detected the message is sent to the machine to stop.
 
-4. The motion of the machine stops when there is an obstacle.
-
-
-| Sub System 3 | | | |
-|-|-|-|-|
-|  | Sub System 1 | Sub System 2 | Sub System 4 |
-| Energy Interaction | 0 | 0 | 0 |
-| Data Interaction | 0 | 1 | 1 |
-| Material Interaction | 0 | 0 | 0 |
-| Spatial Interaction | 0 | 1 | 0 |
-
-Explanation
-
-1. When the obstacle is detected the message is sent to the machine to stop.
-
-2. The motion of the machine stops when there is an obstacle.
-
-3. An message is sent to the machine to notify the user when the obstacle is detected 
-
-| Sub System 4 | | | |
-|-|-|-|-|
-|  | Sub System 1 | Sub System 2 | Sub System 3 |
-| Energy Interaction | 0 | 0 | 0 |
-| Data Interaction | 0 | 0 | 1 |
-| Material Interaction | 0 | 0 | 0 |
-| Spatial Interaction | 0 | 0 | 0 |
-
-Explanation
-
-1. An message is sent to the machine to notify the user when the obstacle is detected 
+4. The motion of the machine stops when there is an obstacle is detected.
 
 
 
