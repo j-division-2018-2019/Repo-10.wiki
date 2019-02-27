@@ -50,8 +50,7 @@
 |-|-|
 | 1 | Pick and place |
 | 2 | motion of machine |
-| 3 | Obstacle detection |
-| 4 | Notification |
+
 
 Interaction details :
 
@@ -64,12 +63,12 @@ Data Interaction : Signals (tactile , acoustic , electrical , visual , etc ) tha
 Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances and constraints that must be maintained between the sub system.
 
 | Sub System 1 | | | |
-|-|-|-|-|
-|  | Sub System 2 | Sub System 3 | Sub System 4 |
-| Energy Interaction | 0 | 0 | 0 |
-| Data Interaction | 0 | 0 | 0 |
-| Material Interaction | 1 | 0 | 0 |
-| Spatial Interaction | 1 | 0 | 0 |
+|-|
+|  | Sub System 2 | 
+| Energy Interaction | 0 | 
+| Data Interaction | 0 | 
+| Material Interaction | 1 | 
+| Spatial Interaction | 1 |
 
 Explanation
 
