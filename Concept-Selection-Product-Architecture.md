@@ -62,7 +62,7 @@ Data Interaction : Signals (tactile , acoustic , electrical , visual , etc ) tha
 
 Spatial Interaction : Geometrical dimensions , degrees of freedom , tolerances and constraints that must be maintained between the sub system.
 
-| Sub System 1 | | | |
+| Sub System 1 | | 
 |-|
 |  | Sub System 2 | 
 | Energy Interaction | 0 | 
