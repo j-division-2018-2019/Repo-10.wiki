@@ -24,7 +24,7 @@ Team Members
 |-|-|-|
 | 1	| Zakee | 1033 |
 | 2	| Nischay	| 1070 |  
-| 3	| Jyostana	| 1004 |
+| 3	| Jyostna	| 1004 |
 | 4	| Laxmi	| 1049 |
 
 
