@@ -1,6 +1,8 @@
 # Circuit Diagram
 ![](https://user-images.githubusercontent.com/47107481/54367159-ebb4a000-4697-11e9-8ab5-22f849ec3311.jpg)
 
+# Flow Chart
+![](https://user-images.githubusercontent.com/47107481/54371603-ad22e380-469f-11e9-8047-7e6a9f9b68b5.jpg)
 
 # Bill of Materials
 
