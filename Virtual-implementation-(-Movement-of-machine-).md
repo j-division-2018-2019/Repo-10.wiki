@@ -17,3 +17,4 @@
 | 9 | Relay module | - | Helps in protecting each circuit from each other | 1 | - |
 | 10 | Screw and nut | Stainless steel | To put together other parts | 10 | - |
 | 11 | Battery | - | 12 V DC power supply for the system | 1 | - |
+| 12 | Bluetooth module | - | Helps in controlling machine from mobile | 1 | - |
