@@ -4,3 +4,10 @@
 ## Flow chart 
 ![](https://user-images.githubusercontent.com/47131502/56904350-b3d4b100-6abb-11e9-9c77-07ee9f484047.PNG)
 ## Bill of materials
+|Sl. No.|Part name|Property|Quantity|
+|-------|---------|--------|--------|
+|1|Arduino|Microprocessor|1|
+|2|Basic Servo|5 volt 1 amp. rating|1|
+|3|Battery|5 Volt|1|
+|4|Bread Board|---|1|
+|5|Wires|For electricity transfer|-|
