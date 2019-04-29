@@ -8,7 +8,8 @@
 |Data interaction|1|
 |Material interaction|0|
 ### Explanation
-There is energy interaction between sub-system 1 and sub-system 2 as the current is sent to the servo motors of sub-system 2 by sub-system 1
-There is data interaction between sub-system 1 and sub-system 2 as data is sent to the servo motros of sub-system 2 by arduino of sub-system 1 
+* There is energy interaction between sub-system 1 and sub-system 2 as the current is sent to the servo motors of sub-system 2 by sub-system 1
+* There is data interaction between sub-system 1 and sub-system 2 as data is sent to the servo motros of sub-system 2 by arduino of sub-system 1 
+* There is no material interaction between sub-system 1 and sub-system 2
 ## Simulink programme 
 ## Image of sub-system 1
