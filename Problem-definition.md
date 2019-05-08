@@ -100,13 +100,12 @@ The machine should be user friendly , stable enough , carry the payload safely a
 
 1.The machine should notify when it reaches it's destination.
 
-2.The machine should notify and stop when there is an intrusion occurred.  
+2.The machine stop when there is an intrusion occurred.  
 
-3.The machine should pick and place the object automatically.
+3.The machine should pick and place the object
 
 4.The machine should move over the rope.
 
-5.The machine should notify when the battery is about to drain.
 
 ## Problem definition 1.3
 
