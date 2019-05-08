@@ -20,3 +20,5 @@
 | 12 | Bluetooth module | - | Helps in controlling machine from mobile | 1 | - |
 | 13 | Basic servo motor | - | angle- 180 | - |
 
+## 3D model
+
