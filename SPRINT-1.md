@@ -15,6 +15,7 @@
 
 ![IMG-20190508-WA0003](https://user-images.githubusercontent.com/47107481/57348484-d62d9500-7173-11e9-9f4e-b761c729c277.jpg)
 
+![IMG-20190508-WA0004](https://user-images.githubusercontent.com/47107481/57348485-d62d9500-7173-11e9-9bda-26429ee3a412.jpg)
 
 ## Image of sub-system 1
 
