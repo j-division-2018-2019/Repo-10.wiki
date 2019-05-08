@@ -13,3 +13,5 @@
 * There is no material interaction between sub-system 1 and sub-system 2
 ## Simulink programme 
 ## Image of sub-system 1
+
+![IMG-20190508-WA0005](https://user-images.githubusercontent.com/47107481/57348382-7afba280-7173-11e9-9dcf-075830af8f4b.jpg)
