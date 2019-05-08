@@ -1,2 +1,3 @@
 # ABSTRACT
 ## 
+Our need statement is a rope walking bot. It should basically traverse on the rope from one a given point to a desired destination. We added one more function to it : carrying pay load through pick and place function . Our bot uses a 60 rpm geared DC motor with a servo motor . Our bot uses linkage mechanism with simple gear train mechanism . It slides on the the rope as the legs push the rope and the body turning it into a sliding bot .
