@@ -16,3 +16,5 @@
 ### We wrote program to control the movement of the servo motors.Once the program was uploaded to Arduino Mega 2560,we checked it was working according to our requirement or not.After uploading the program,it was found that the movement of the servo motor was appropriate as required to pick and block.Then we fixed acrylic claw with the servo motor and tested for their interaction.After fixing the claw with,it was able to pick and block.
 ## SIMULINK PROGRAMME
 ## IMAGE OF SUB-SYSTEM 2
+
+
