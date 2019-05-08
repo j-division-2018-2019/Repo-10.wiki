@@ -11,5 +11,5 @@
 |3|Battery|5 Volt|1|
 |4|Bread Board|---|1|
 |5|Wires|For electricity transfer|-|
-## Image 
+## 3D MODEL 
 ![](https://user-images.githubusercontent.com/47131502/56910266-c654e780-6ac7-11e9-8290-bc672e5895aa.jpg)
