@@ -21,3 +21,6 @@
 | 11 | Battery | - | 12 V DC power supply for the system | 1 | - |
 | 12 | Bluetooth module | - | Helps in controlling machine from mobile | 1 | - |
 | 13 | Basic servo motor | - | angle- 180 | - |
+
+## 3D model
+
